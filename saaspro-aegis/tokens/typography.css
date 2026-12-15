@@ -1,0 +1,58 @@
+/* SaaS Pro Aegis — typography tokens */
+@import url('../fonts/fonts.css'); /* local font files; no network needed */
+
+:root, [data-theme="light"] {
+  --font-sans: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', monospace;
+
+  --text-2xs: 11px;
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-md: 14px;
+  --text-lg: 16px;
+  --text-xl: 20px;
+  --text-2xl: 26px;
+  --text-3xl: 34px;
+  --text-4xl: 44px;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --weight-extrabold: 800;
+
+  --leading-tight: 1.15;
+  --leading-snug: 1.35;
+  --leading-normal: 1.55;
+
+  --tracking-tight: -0.02em;
+  --tracking-caps: 0.08em;
+  --font-title: var(--font-sans);
+  --title-case: none;
+  --title-tracking: normal;
+  --title-scale: 1;
+  --title-mark: none;
+  --font-label: var(--font-sans);
+  --label-case: none;
+  --label-tracking: normal;
+  --label-scale: 1;
+  --font-number: var(--font-sans);
+  --number-weight: 800;
+  --number-tracking: -0.02em;
+  --font-display: var(--font-sans);
+  --display-case: none;
+  --display-tracking: -0.02em;
+  --display-scale: 1;
+  --display-weight: 800;
+  --font-badge: var(--font-sans);
+  --badge-case: none;
+  --badge-tracking: 0.02em;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--text-body);
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--brand-600); text-decoration: none; }
+a:hover { color: var(--brand-700); text-decoration: underline; }
